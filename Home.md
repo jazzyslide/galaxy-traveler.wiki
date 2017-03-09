@@ -2,7 +2,7 @@
 
 Vol.1（コアパッケージ）：宇宙空間にてキャラクター（宇宙船）を操作し、（あらかじめ手動で配置した）向かってくる障害物（岩）を避ける(Unity Basic, GameObject等)
 
-Vol.2a（追加パッケージ）：ぶつかる（衝突判定：障害物とキャラクターがぶつかったら終わり）(条件処理：Rigidbody, Collider等)
+[Vol.2a（追加パッケージ）：ぶつかる（衝突判定：障害物とキャラクターがぶつかったら終わり）(条件処理：Rigidbody, Collider等)](https://github.com/jazzyslide/galaxy-traveler/wiki/Vol.2a%EF%BC%88%E8%BF%BD%E5%8A%A0%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%EF%BC%89)
 
 【未実装】vol.2b（追加パッケージ）：障害物の自動生成、ビームの出力(インスタンスの概念：Prefabなど)
 
